@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="phone-view">
+
+    <div class="confetti-container" id="confettiContainer"></div>
+
+    <main class="game-container">
+
+        <header>
+            <div class="top-bar">
+
+                <span class="game-tag">✦ ARCADE EDITION</span>
+
+                <div class="top-controls">
+
+                    <select id="viewSize" class="view-select">
+                        <option value="phone">📱 Phone View</option>
+                        <option value="full">💻 Full Window</option>
+                    </select>
+
+                    <button id="themeBtn" class="theme-btn">
+                        ☀️ Light Mode
+                    </button>
+
+                </div>
+            </div>
+
+            <h1>TIC TAC TOE</h1>
+            <p>Challenge Your Mind. Win The Game!</p>
+        </header>
+
+        <section class="name-section">
+
+            <h3>✦ CUSTOM PLAYER NAMES</h3>
+
+            <div class="name-inputs">
+
+                <div class="input-group">
+                    <label for="nameX">Player X</label>
+                    <input type="text" id="nameX" placeholder="Enter Player 1 Name" maxlength="16">
+                </div>
+
+                <div class="input-group">
+                    <label for="nameO">Player O</label>
+                    <input type="text" id="nameO" placeholder="Enter Player 2 Name" maxlength="16">
+                </div>
+
+            </div>
+
+            <button id="applyNamesBtn" class="apply-btn">Apply Names</button>
+
+        </section>
+
+        <section class="scoreboard">
+
+            <div class="score-card active" id="playerX">
+                <h3 id="labelX">PLAYER X</h3>
+                <span id="scoreX">0</span>
+            </div>
+
+            <div class="score-card" id="playerO">
+                <h3 id="labelO">PLAYER O</h3>
+                <span id="scoreO">0</span>
+            </div>
+
+        </section>
+
+        <section class="game-modes">
+
+            <h3>SELECT GAME MODE</h3>
+
+            <div class="mode-buttons">
+
+                <button id="pvpBtn" class="mode-btn active">
+                    👥 Two Players
+                </button>
+
+                <button id="computerBtn" class="mode-btn">
+                    🤖 Vs Computer
+                </button>
+
+            </div>
+
+            <div class="difficulty-box" id="difficultyBox">
+
+                <label for="difficulty">AI Difficulty:</label>
+
+                <select id="difficulty">
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+
+            </div>
+
+        </section>
+
+        <div class="extra-controls">
+
+            <label class="sound-control">
+                <input type="checkbox" id="soundToggle" checked>
+                🔊 Sound Effects
+            </label>
+
+        </div>
+
+        <div class="status" id="status">
+            Player X's Turn
+        </div>
+
+        <section class="board" id="board">
+
+            <button class="cell" data-index="0"></button>
+            <button class="cell" data-index="1"></button>
+            <button class="cell" data-index="2"></button>
+
+            <button class="cell" data-index="3"></button>
+            <button class="cell" data-index="4"></button>
+            <button class="cell" data-index="5"></button>
+
+            <button class="cell" data-index="6"></button>
+            <button class="cell" data-index="7"></button>
+            <button class="cell" data-index="8"></button>
+
+        </section>
+
+        <div class="buttons">
+
+            <button id="restartBtn">⟳ Restart Game</button>
+            <button id="resetBtn">Reset Score</button>
+
+        </div>
+
+        <footer>
+            <p>Made with ❤️ | Ultimate Tic Tac Toe</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
